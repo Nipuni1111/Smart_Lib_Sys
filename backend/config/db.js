@@ -1,6 +1,8 @@
 import mongoose from "mongoose";
 import colors from "colors";
- import cors from "cors";
+import dns from "node:dns";
+
+dns.setServers(["8.8.8.8", "8.8.4.4"]);
 
 const connectDB = async () => {
   try {
